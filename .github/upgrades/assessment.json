@@ -1,0 +1,1777 @@
+{
+  "settings": {
+    "components": {
+      "code": false,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2025-12-18T18:24:36.0517245Z",
+  "analysisEndTime": "2025-12-18T18:24:37.1491101Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 3,
+      "issues": 7,
+      "incidents": 72,
+      "effort": 72
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 63,
+        "Optional": 0,
+        "Potential": 9,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 2,
+        "Project": 3,
+        "Api": 67
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "65C02WPF\\65C02WPF.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 68,
+      "properties": {
+        "appName": "65C02WPF",
+        "projectKind": "Wpf",
+        "frameworks": [
+          "net9.0-windows7.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 10,
+        "numberOfCodeFiles": 9,
+        "linesTotal": 712,
+        "linesOfCode": 592,
+        "totalApiScanned": 489,
+        "minLinesOfCodeToChange": 67,
+        "maxLinesOfCodeToChange": 67
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "d5d765bd-9730-4336-a0a3-d1205e74f61a",
+          "ruleId": "Project.0002",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net9.0-windows7.0\nRecommended target framework: net10.0-windows",
+              "protected": "Current target framework: net9.0-windows7.0\nRecommended target framework: net10.0-windows"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\65C02WPF.csproj",
+            "snippet": "Current target framework: net9.0-windows7.0\nRecommended target framework: net10.0-windows",
+            "protectedSnippet": "Current target framework: net9.0-windows7.0\nRecommended target framework: net10.0-windows",
+            "properties": {
+              "CurrentTargetFramework": "net9.0-windows7.0",
+              "RecommendedTargetFramework": "net10.0-windows"
+            }
+          }
+        },
+        {
+          "incidentId": "405f46ac-3f1c-4ce8-a871-0c8fc5a67d59",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "InternalTypeHelper",
+              "protected": "M:System.Windows.Markup.InternalTypeHelper.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\GeneratedInternalTypeHelper.g.i.cs",
+            "snippet": "InternalTypeHelper",
+            "protectedSnippet": "M:System.Windows.Markup.InternalTypeHelper.#ctor",
+            "label": "M:System.Windows.Markup.InternalTypeHelper.#ctor",
+            "line": 19,
+            "column": 76
+          }
+        },
+        {
+          "incidentId": "0f8e31af-f53d-4c59-8656-c57f961bef5f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "InternalTypeHelper",
+              "protected": "T:System.Windows.Markup.InternalTypeHelper"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\GeneratedInternalTypeHelper.g.i.cs",
+            "snippet": "InternalTypeHelper",
+            "protectedSnippet": "T:System.Windows.Markup.InternalTypeHelper",
+            "label": "T:System.Windows.Markup.InternalTypeHelper",
+            "line": 19,
+            "column": 76
+          }
+        },
+        {
+          "incidentId": "42577494-dbde-415c-b7a9-b999f13e9d7b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "M:System.Configuration.ApplicationSettingsBase.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "label": "M:System.Configuration.ApplicationSettingsBase.#ctor",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "2710e272-49c3-457e-a45e-be92a7facfba",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ApplicationSettingsBase",
+              "protected": "T:System.Configuration.ApplicationSettingsBase"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\Properties\\Settings.Designer.cs",
+            "snippet": "ApplicationSettingsBase",
+            "protectedSnippet": "T:System.Configuration.ApplicationSettingsBase",
+            "label": "T:System.Configuration.ApplicationSettingsBase",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 15,
+            "column": 74
+          }
+        },
+        {
+          "incidentId": "2d927b23-845f-4373-93d2-d095257fac93",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IValueConverter",
+              "protected": "T:System.Windows.Data.IValueConverter"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\HexConverter.cs",
+            "snippet": "IValueConverter",
+            "protectedSnippet": "T:System.Windows.Data.IValueConverter",
+            "label": "T:System.Windows.Data.IValueConverter",
+            "line": 9,
+            "column": 32
+          }
+        },
+        {
+          "incidentId": "baf921b0-4000-4a58-9a93-09dd3169a47f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public override ValidationResult Validate(object value, CultureInfo cultureInfo)",
+              "protected": "T:System.Windows.Controls.ValidationResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "public override ValidationResult Validate(object value, CultureInfo cultureInfo)",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationResult",
+            "label": "T:System.Windows.Controls.ValidationResult",
+            "line": 7,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "3ed4f3eb-357b-4652-ba8a-82b4bb1fb3f6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new ValidationResult(false, \u0022Value is not a hex number\u0022);",
+              "protected": "T:System.Windows.Controls.ValidationResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return new ValidationResult(false, \u0022Value is not a hex number\u0022);",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationResult",
+            "label": "T:System.Windows.Controls.ValidationResult",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "103477c7-b32c-4ad3-b7bd-69b124e89fa8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new ValidationResult(false, \u0022Value is not a hex number\u0022);",
+              "protected": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return new ValidationResult(false, \u0022Value is not a hex number\u0022);",
+            "protectedSnippet": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)",
+            "label": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "3dbe8dd4-3b6d-484a-82c6-dd5d0a0222de",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new ValidationResult(false, \u0022Value is out of range\u0022);",
+              "protected": "T:System.Windows.Controls.ValidationResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return new ValidationResult(false, \u0022Value is out of range\u0022);",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationResult",
+            "label": "T:System.Windows.Controls.ValidationResult",
+            "line": 17,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "8099b6c8-0792-4aad-a2b6-f84f3efdf241",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new ValidationResult(false, \u0022Value is out of range\u0022);",
+              "protected": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return new ValidationResult(false, \u0022Value is out of range\u0022);",
+            "protectedSnippet": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)",
+            "label": "M:System.Windows.Controls.ValidationResult.#ctor(System.Boolean,System.Object)",
+            "line": 17,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "507c19f3-815b-4063-b799-893f969a1c0a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return ValidationResult.ValidResult;",
+              "protected": "T:System.Windows.Controls.ValidationResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return ValidationResult.ValidResult;",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationResult",
+            "label": "T:System.Windows.Controls.ValidationResult",
+            "line": 13,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "f83cb980-51bb-41cd-b387-1839e2525813",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return ValidationResult.ValidResult;",
+              "protected": "T:System.Windows.Controls.ValidationResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return ValidationResult.ValidResult;",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationResult",
+            "label": "T:System.Windows.Controls.ValidationResult",
+            "line": 13,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "d87d08c7-e3cf-4f53-a4fb-3c94f6fc19e8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return ValidationResult.ValidResult;",
+              "protected": "P:System.Windows.Controls.ValidationResult.ValidResult"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "return ValidationResult.ValidResult;",
+            "protectedSnippet": "P:System.Windows.Controls.ValidationResult.ValidResult",
+            "label": "P:System.Windows.Controls.ValidationResult.ValidResult",
+            "line": 13,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "4968fc5c-08b2-4f79-b916-24638c69d848",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ValidationRule",
+              "protected": "M:System.Windows.Controls.ValidationRule.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "ValidationRule",
+            "protectedSnippet": "M:System.Windows.Controls.ValidationRule.#ctor",
+            "label": "M:System.Windows.Controls.ValidationRule.#ctor",
+            "line": 5,
+            "column": 26
+          }
+        },
+        {
+          "incidentId": "e358cd50-d049-4612-a492-32f7fe4e6a69",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ValidationRule",
+              "protected": "T:System.Windows.Controls.ValidationRule"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\ValidHexInput.cs",
+            "snippet": "ValidationRule",
+            "protectedSnippet": "T:System.Windows.Controls.ValidationRule",
+            "label": "T:System.Windows.Controls.ValidationRule",
+            "line": 5,
+            "column": 26
+          }
+        },
+        {
+          "incidentId": "f81351be-f014-41c7-a20b-2c262084333f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "app.Run();",
+              "protected": "M:System.Windows.Application.Run"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "app.Run();",
+            "protectedSnippet": "M:System.Windows.Application.Run",
+            "label": "M:System.Windows.Application.Run",
+            "line": 80,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a5c17769-708b-4b02-a86c-e2a385a60e7a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 65,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "438cdc7e-92ba-49a5-b847-e3bb9e95f039",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "label": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "line": 65,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f7b09f53-fd85-41f2-8189-0ac2c1cce62c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/app.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/app.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 62,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "91914a67-bb99-4977-b21e-cbeeacf3451a",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/app.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/app.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 62,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d462157f-163e-4c04-bd2c-0d54b72b39d6",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 58,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "69be5e27-e461-4664-a795-4b6a4256e445",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 58,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0308ed0c-24dd-4db8-8fb0-3d54d1d205a7",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 58,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "dcca777c-600f-4983-a181-db3d81ac6c90",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "P:System.Windows.Application.StartupUri"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\App.g.i.cs",
+            "snippet": "this.StartupUri = new System.Uri(\u0022MainWindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "P:System.Windows.Application.StartupUri",
+            "label": "P:System.Windows.Application.StartupUri",
+            "line": 58,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f0275656-211a-45a7-8a8d-0c8acffd10a5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application",
+              "protected": "M:System.Windows.Application.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\App.xaml.cs",
+            "snippet": "Application",
+            "protectedSnippet": "M:System.Windows.Application.#ctor",
+            "label": "M:System.Windows.Application.#ctor",
+            "line": 7,
+            "column": 31
+          }
+        },
+        {
+          "incidentId": "7bdaee6a-f63a-4ffe-a4c1-a411e2bbe67a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Application",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\App.xaml.cs",
+            "snippet": "Application",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 7,
+            "column": 31
+          }
+        },
+        {
+          "incidentId": "80260901-f65d-41f8-bd36-da23576df851",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 145,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9bf6bb39-826d-4481-9375-76339ec6900a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 145,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "97de85c9-762f-486b-b522-e72da01a97ea",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 145,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f7155131-965c-4c4f-8585-5eec49d2a7d5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+              "protected": "E:System.Windows.Controls.Primitives.ButtonBase.Click"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Prev.Click \u002B= new System.Windows.RoutedEventHandler(this.Prev_Click);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "label": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "line": 145,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "229fb41b-d2d7-49d3-bd09-9d2aa8e2ce43",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Prev = ((System.Windows.Controls.Primitives.RepeatButton)(target));",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Prev = ((System.Windows.Controls.Primitives.RepeatButton)(target));",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 142,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1238c28c-cbbe-4aed-bcc8-746cd6a27e8f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 136,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "34afdc47-847a-44c7-8d41-ab6489569301",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 136,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "186a5547-d926-49fa-922e-80bdc8a7b671",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 136,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e0630d1d-fed3-456c-877d-de1745690652",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+              "protected": "E:System.Windows.Controls.Primitives.ButtonBase.Click"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Next.Click \u002B= new System.Windows.RoutedEventHandler(this.Next_Click);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "label": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "line": 136,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f47bca42-afd6-4ad0-84fe-937f783d34a2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Next = ((System.Windows.Controls.Primitives.RepeatButton)(target));",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Next = ((System.Windows.Controls.Primitives.RepeatButton)(target));",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 133,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ba687e8f-255a-4dfa-83be-0ad7907bf10d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 127,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f36eb47f-ee92-4c69-85b6-0f0041477ed0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 127,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "af614a69-c365-4553-ab14-7349942534ed",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+              "protected": "E:System.Windows.Controls.Primitives.ButtonBase.Click"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "((System.Windows.Controls.Button)(target)).Click \u002B= new System.Windows.RoutedEventHandler(this.Page_Click);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "label": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "line": 127,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0058e120-fb90-430b-8c44-9e413b997461",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 119,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "25417141-6efa-4669-8394-795f331b673c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 119,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b1d8d941-9eeb-4341-b28c-f7655900aac5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 119,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "86c2779a-e5ce-40df-80b4-62f4fcababea",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+              "protected": "E:System.Windows.Controls.Primitives.ButtonBase.Click"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Step.Click \u002B= new System.Windows.RoutedEventHandler(this.Step_Click);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "label": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "line": 119,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c9060c16-0c77-433b-9363-06938c7c83a7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Step = ((System.Windows.Controls.Button)(target));",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Step = ((System.Windows.Controls.Button)(target));",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 116,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "56943a26-593c-46eb-86b4-868799514bda",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 110,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b5276631-81ee-48db-b94d-4ebb7e2d18b7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 110,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "781a4853-bade-4ced-9261-76f718bc0a6c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+              "protected": "T:System.Windows.RoutedEventHandler"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+            "protectedSnippet": "T:System.Windows.RoutedEventHandler",
+            "label": "T:System.Windows.RoutedEventHandler",
+            "line": 110,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "02b60ea6-0f4b-4469-bdeb-3be514395240",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+              "protected": "E:System.Windows.Controls.Primitives.ButtonBase.Click"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Reset.Click \u002B= new System.Windows.RoutedEventHandler(this.Reset_Click);",
+            "protectedSnippet": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "label": "E:System.Windows.Controls.Primitives.ButtonBase.Click",
+            "line": 110,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "87e854f5-1ce7-47db-8dd0-6bbb432e36dd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "this.Reset = ((System.Windows.Controls.Button)(target));",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "this.Reset = ((System.Windows.Controls.Button)(target));",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 107,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "389832be-c732-413a-8da9-c9cab2bd6d64",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "T:System.Windows.Application"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "T:System.Windows.Application",
+            "label": "T:System.Windows.Application",
+            "line": 91,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9f9d51c5-62a7-4cb2-8715-6627857bd135",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+              "protected": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "System.Windows.Application.LoadComponent(this, resourceLocater);",
+            "protectedSnippet": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "label": "M:System.Windows.Application.LoadComponent(System.Object,System.Uri)",
+            "line": 91,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "28249317-a8ab-401e-9730-0ffc13453550",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 88,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "014dad0f-c75d-41a7-b4ef-97248bca4617",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+              "protected": "M:System.Uri.#ctor(System.String,System.UriKind)"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "System.Uri resourceLocater = new System.Uri(\u0022/65C02WPF;component/mainwindow.xaml\u0022, System.UriKind.Relative);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "label": "M:System.Uri.#ctor(System.String,System.UriKind)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 88,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c38e834a-5764-4b16-87fe-d0506c2dbd67",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Prev",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "Prev",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 71,
+            "column": 65
+          }
+        },
+        {
+          "incidentId": "25f30f39-9ad7-45cf-abc5-3274c0578456",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Next",
+              "protected": "T:System.Windows.Controls.Primitives.RepeatButton"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "Next",
+            "protectedSnippet": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "label": "T:System.Windows.Controls.Primitives.RepeatButton",
+            "line": 63,
+            "column": 65
+          }
+        },
+        {
+          "incidentId": "08f1d546-eb2e-4e46-a8bb-5c7e910db9e6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Step",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "Step",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 55,
+            "column": 48
+          }
+        },
+        {
+          "incidentId": "c48706cd-b709-4bf4-bdbc-29baf0c30bce",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Reset",
+              "protected": "T:System.Windows.Controls.Button"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "Reset",
+            "protectedSnippet": "T:System.Windows.Controls.Button",
+            "label": "T:System.Windows.Controls.Button",
+            "line": 47,
+            "column": 48
+          }
+        },
+        {
+          "incidentId": "437c90e5-3290-4824-99aa-5cd85a5eba98",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void Page_Click(object sender, RoutedEventArgs e)",
+              "protected": "T:System.Windows.RoutedEventArgs"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "private void Page_Click(object sender, RoutedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.RoutedEventArgs",
+            "label": "T:System.Windows.RoutedEventArgs",
+            "line": 63,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "6b300a93-09bd-47bb-b096-02e47dc862d9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void Prev_Click(object sender, RoutedEventArgs e)",
+              "protected": "T:System.Windows.RoutedEventArgs"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "private void Prev_Click(object sender, RoutedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.RoutedEventArgs",
+            "label": "T:System.Windows.RoutedEventArgs",
+            "line": 44,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "d3a5df98-172c-43c1-8efb-c0bc7fde5261",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void Next_Click(object sender, RoutedEventArgs e)",
+              "protected": "T:System.Windows.RoutedEventArgs"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "private void Next_Click(object sender, RoutedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.RoutedEventArgs",
+            "label": "T:System.Windows.RoutedEventArgs",
+            "line": 37,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "f91605d4-964f-4969-b822-b7a0ed4ae602",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void Step_Click(object sender, RoutedEventArgs e)",
+              "protected": "T:System.Windows.RoutedEventArgs"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "private void Step_Click(object sender, RoutedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.RoutedEventArgs",
+            "label": "T:System.Windows.RoutedEventArgs",
+            "line": 28,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "90594ed5-8058-47cc-b1fe-0c6c43714eb1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "private void Reset_Click(object sender, RoutedEventArgs e)",
+              "protected": "T:System.Windows.RoutedEventArgs"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "private void Reset_Click(object sender, RoutedEventArgs e)",
+            "protectedSnippet": "T:System.Windows.RoutedEventArgs",
+            "label": "T:System.Windows.RoutedEventArgs",
+            "line": 18,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "a86cfa86-b606-4f24-ad45-1fc043fde9f0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public MainWindow()\r\n        {\r\n            this.InitializeComponent();\r\n        }",
+              "protected": "M:System.Windows.Window.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "public MainWindow()\r\n        {\r\n            this.InitializeComponent();\r\n        }",
+            "protectedSnippet": "M:System.Windows.Window.#ctor",
+            "label": "M:System.Windows.Window.#ctor",
+            "line": 13,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "f7dbda48-d7ff-4331-8f4a-7210ab8658ab",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DataContext",
+              "protected": "P:System.Windows.FrameworkElement.DataContext"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "DataContext",
+            "protectedSnippet": "P:System.Windows.FrameworkElement.DataContext",
+            "label": "P:System.Windows.FrameworkElement.DataContext",
+            "line": 11,
+            "column": 67
+          }
+        },
+        {
+          "incidentId": "1f58f956-4370-4c03-8fda-b509b1874bb8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public MainWindow()\r\n        {\r\n            this.InitializeComponent();\r\n        }",
+              "protected": "M:System.Windows.Window.#ctor"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "public MainWindow()\r\n        {\r\n            this.InitializeComponent();\r\n        }",
+            "protectedSnippet": "M:System.Windows.Window.#ctor",
+            "label": "M:System.Windows.Window.#ctor",
+            "line": 13,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "c7a931f1-1380-4243-8604-ff7ace9b3dd8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IComponentConnector",
+              "protected": "T:System.Windows.Markup.IComponentConnector"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\obj\\Debug\\net9.0-windows7.0\\MainWindow.g.i.cs",
+            "snippet": "IComponentConnector",
+            "protectedSnippet": "T:System.Windows.Markup.IComponentConnector",
+            "label": "T:System.Windows.Markup.IComponentConnector",
+            "line": 42,
+            "column": 83
+          }
+        },
+        {
+          "incidentId": "ebf10558-ca36-411b-9253-d337e1456de4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "65C02WPF\\65C02WPF.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Window",
+              "protected": "T:System.Windows.Window"
+            },
+            "kind": "File",
+            "path": "65C02WPF\\MainWindow.xaml.cs",
+            "snippet": "Window",
+            "protectedSnippet": "T:System.Windows.Window",
+            "label": "T:System.Windows.Window",
+            "line": 7,
+            "column": 38
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "2710e272-49c3-457e-a45e-be92a7facfba",
+            "42577494-dbde-415c-b7a9-b999f13e9d7b"
+          ]
+        },
+        {
+          "featureId": "Wpf",
+          "incidents": [
+            "c7a931f1-1380-4243-8604-ff7ace9b3dd8",
+            "c48706cd-b709-4bf4-bdbc-29baf0c30bce",
+            "08f1d546-eb2e-4e46-a8bb-5c7e910db9e6",
+            "25f30f39-9ad7-45cf-abc5-3274c0578456",
+            "c38e834a-5764-4b16-87fe-d0506c2dbd67",
+            "87e854f5-1ce7-47db-8dd0-6bbb432e36dd",
+            "02b60ea6-0f4b-4469-bdeb-3be514395240",
+            "56943a26-593c-46eb-86b4-868799514bda",
+            "c9060c16-0c77-433b-9363-06938c7c83a7",
+            "86c2779a-e5ce-40df-80b4-62f4fcababea",
+            "0058e120-fb90-430b-8c44-9e413b997461",
+            "af614a69-c365-4553-ab14-7349942534ed",
+            "f47bca42-afd6-4ad0-84fe-937f783d34a2",
+            "e0630d1d-fed3-456c-877d-de1745690652",
+            "1238c28c-cbbe-4aed-bcc8-746cd6a27e8f",
+            "229fb41b-d2d7-49d3-bd09-9d2aa8e2ce43",
+            "f7155131-965c-4c4f-8585-5eec49d2a7d5",
+            "80260901-f65d-41f8-bd36-da23576df851",
+            "e358cd50-d049-4612-a492-32f7fe4e6a69",
+            "4968fc5c-08b2-4f79-b916-24638c69d848",
+            "d87d08c7-e3cf-4f53-a4fb-3c94f6fc19e8",
+            "f83cb980-51bb-41cd-b387-1839e2525813",
+            "507c19f3-815b-4063-b799-893f969a1c0a",
+            "8099b6c8-0792-4aad-a2b6-f84f3efdf241",
+            "3dbe8dd4-3b6d-484a-82c6-dd5d0a0222de",
+            "103477c7-b32c-4ad3-b7bd-69b124e89fa8",
+            "3ed4f3eb-357b-4652-ba8a-82b4bb1fb3f6",
+            "baf921b0-4000-4a58-9a93-09dd3169a47f",
+            "2d927b23-845f-4373-93d2-d095257fac93",
+            "0f8e31af-f53d-4c59-8656-c57f961bef5f",
+            "405f46ac-3f1c-4ce8-a871-0c8fc5a67d59"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "CPU\\CPU.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "CPU",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "netcoreapp3.1"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 920,
+        "linesOfCode": 920,
+        "totalApiScanned": 211,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "dce4e720-155e-48bd-8567-0f4fd8da3251",
+          "ruleId": "NuGet.0003",
+          "projectPath": "CPU\\CPU.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "CPU\\CPU.csproj",
+            "snippet": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Data.DataSetExtensions 4.5.0",
+            "properties": {
+              "PackageId": "System.Data.DataSetExtensions",
+              "PackageVersion": "4.5.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3541b7af-1511-4c0d-9d2b-47941a9f39b5",
+          "ruleId": "Project.0002",
+          "projectPath": "CPU\\CPU.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+              "protected": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "CPU\\CPU.csproj",
+            "snippet": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "netcoreapp3.1",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "Memory\\Memory.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Memory",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "netcoreapp3.1"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 2,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 83,
+        "linesOfCode": 83,
+        "totalApiScanned": 28,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f4819fdd-c28e-4649-89ef-7db731b0b101",
+          "ruleId": "NuGet.0003",
+          "projectPath": "Memory\\Memory.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "Memory\\Memory.csproj",
+            "snippet": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Data.DataSetExtensions, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Data.DataSetExtensions 4.5.0",
+            "properties": {
+              "PackageId": "System.Data.DataSetExtensions",
+              "PackageVersion": "4.5.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "43aa4cc8-2066-4d62-b495-5b5adf5f61eb",
+          "ruleId": "Project.0002",
+          "projectPath": "Memory\\Memory.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+              "protected": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "Memory\\Memory.csproj",
+            "snippet": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: netcoreapp3.1\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "netcoreapp3.1",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "LegacyConfiguration": {
+      "id": "LegacyConfiguration",
+      "isFeature": false,
+      "description": "Legacy XML-based configuration system (app.config/web.config) that has been replaced by a more flexible configuration model in .NET Core. The old system was rigid and XML-based. Migrate to Microsoft.Extensions.Configuration with JSON/environment variables; use System.Configuration.ConfigurationManager NuGet package as interim bridge if needed.",
+      "label": "Legacy Configuration System",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Configuration in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341702",
+          "isCustom": false
+        }
+      ]
+    },
+    "Wpf": {
+      "id": "Wpf",
+      "isFeature": false,
+      "description": "WPF APIs for building Windows desktop applications with XAML-based UI that are available in .NET on Windows. WPF provides rich desktop UI capabilities with data binding and styling. Enable Windows Desktop support: Option 1 (Recommended): Target net9.0-windows; Option 2: Add \u003CUseWindowsDesktop\u003Etrue\u003C/UseWindowsDesktop\u003E.",
+      "label": "WPF (Windows Presentation Foundation)",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "WPF on .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2342008",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

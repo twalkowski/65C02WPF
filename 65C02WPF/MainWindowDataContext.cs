@@ -151,6 +151,13 @@ namespace _65C02WPF
             set => Set(ref _hexDump, value);
         }
 
+        private string _disassembly;
+        public string Disassembly
+        {
+            get => _disassembly;
+            set => Set(ref _disassembly, value);
+        }
+
 
         // Public Methods
 
@@ -158,7 +165,7 @@ namespace _65C02WPF
         /// Populate the data context for the simulator with the CPU registers and flags
         /// </summary>
         /// <param name="cpu">The instance of CPU to display</param>
-        public void DisplayCpuData(CPU cpu)
+        public void ShowCpuData(CPU cpu)
         {
             Accumulator = cpu.A;
             XRegister = cpu.X;
@@ -168,7 +175,7 @@ namespace _65C02WPF
             StatusRegister = cpu.SR;
             Address = cpu.AddressBus;
             Data = cpu.DataBus;
-
+            Disassembly = cpu.distext;
             NFlag = cpu.N;
             VFlag = cpu.V;
             BFlag = cpu.B;
@@ -184,10 +191,10 @@ namespace _65C02WPF
         /// <param name="mem">The Memory instance display</param>
         /// <param name="page">the 256-byte page to display</param>
         /// <returns>a string repersentation of the memory page</returns>
-        public string DisplayMemoryPageAsHexDump(Memory mem, int page)
+        public string ShowMemoryPageAsHexDump(Memory mem, int page)
         {
-            StringBuilder hexString = new StringBuilder("");
-            StringBuilder charString = new StringBuilder("    ");
+            StringBuilder hexString = new("");
+            StringBuilder charString = new("    ");
             int i;
             int v;
 
