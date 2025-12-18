@@ -57,7 +57,7 @@ namespace _65C02WPF
         }
 
         public Action DoWork;
-//        public Action GetAddress;
+        //        public Action GetAddress;
 
         ///----------
     }

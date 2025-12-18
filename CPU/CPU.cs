@@ -15,13 +15,13 @@ namespace _65C02WPF
         public byte Y;
 
         private byte sp;
-        public short SP
+        public ushort SP
         {
-            get { return (short)(sp + 0x0100); }
+            get { return (ushort)(sp + 0x0100); }
             set { sp = (byte)value; }
         }
 
-        public short PC;
+        public ushort PC;
 
         public byte SR
         {
@@ -29,7 +29,7 @@ namespace _65C02WPF
             set { SRToFlags((byte)value); }
         }
 
-        public short AddressBus;
+        public ushort AddressBus;
         public byte DataBus;
 
         public bool N = false;

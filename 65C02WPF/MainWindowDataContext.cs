@@ -193,8 +193,8 @@ namespace _65C02WPF
         /// <returns>a string repersentation of the memory page</returns>
         public string ShowMemoryPageAsHexDump(Memory mem, int page)
         {
-            StringBuilder hexString = new StringBuilder("");
-            StringBuilder charString = new StringBuilder("    ");
+            StringBuilder hexString = new("");
+            StringBuilder charString = new("    ");
             int i;
             int v;
 
